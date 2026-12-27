@@ -44,3 +44,4 @@ console.log("Hello, World!");
 - [C](linguagens/c.md)
 - [Python](linguagens/python.md)
 - [Rust](linguagens/rust.md)
+- [Bash](https://limidadidou.github.io/kalihacker/)
